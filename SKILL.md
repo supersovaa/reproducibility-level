@@ -7,6 +7,17 @@ description: Use when designing, implementing, testing, or reviewing reproducibi
 
 In this single-user AI-agent workflow, identify the relevant reproduction targets during design, implementation, testing, or review. For each target, apply its agreed guarantee or establish the required decision through the owning workflow.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 要件 | 結果や状態の再現性保証を定める |
+| 設計 | 再現対象・条件・一致基準を設計する |
+| 計画 | 再現性保証を実装計画に反映する |
+| 実装 | 再現性を保証する処理を実装する |
+| テスト・検証 | 結果や状態の再現性を検証する |
+| レビュー | 再現性保証をレビューする |
+
 ## Declare the contract per target
 
 Use the task or repository's authoritative requirements and design for existing behavior and reproduction contracts. For each relevant reproduction target, identify:
